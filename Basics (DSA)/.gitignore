@@ -1,0 +1,23 @@
+# Ignore executable files
+*.exe
+
+# Ignore object files
+*.o
+*.obj
+
+# Ignore debugging files
+*.pdb
+*.ilk
+
+# Ignore compiled output folders
+bin/
+build/
+Debug/
+Release/
+
+# Ignore temporary files
+*.tmp
+*.log
+
+# Ignore VS Code workspace settings (optional)
+.vscode/
