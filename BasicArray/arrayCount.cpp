@@ -11,9 +11,19 @@ class Solution {
     }
 };
 int main() {
-    int arr[] = {1,2,4,3,5};
-    int n = 5;
+    int n;
+    cout << "Enter the number of elements : ";
+    cin >> n;
+
+    int arr[n];
+    cout << "Enter array elements : ";
+    for (int i = 0; i<n; i++) {
+        cin >> arr[i];
+    }
     Solution sol;
     cout << "sum of elements in array is :" << sol.countArray(arr , n) << endl;
     return 0;
 }
+
+TIME COMPLEXITY : O(n)
+SPACE : O(1)
